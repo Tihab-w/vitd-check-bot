@@ -1,0 +1,45 @@
+{
+  "_comment": "Illustrative weights. A clinician MUST review these before public launch. Edit numbers freely, then restart the bot. Keys must match the option keys in core/questions.py.",
+  "thresholds": {
+    "moderate": 4,
+    "high": 9
+  },
+  "symptoms": {
+    "fatigue": 1,
+    "bone_pain": 2,
+    "muscle_weakness": 2,
+    "frequent_infections": 1,
+    "low_mood": 1,
+    "hair_loss": 1,
+    "slow_wound_healing": 1,
+    "back_pain": 1
+  },
+  "lifestyle": {
+    "low_sun": 2,
+    "indoors": 1,
+    "covered_clothing": 1,
+    "sunscreen": 0.5,
+    "low_diet": 1,
+    "no_supplements": 1
+  },
+  "risk_factors": {
+    "dark_skin": 2,
+    "age_65": 2,
+    "obesity": 2,
+    "far_from_equator": 1,
+    "kidney_liver": 2,
+    "malabsorption": 3,
+    "steroids_anticonvulsants": 2,
+    "fractures_osteoporosis": 2,
+    "previous_low_vitd": 3
+  },
+  "other": {
+    "pregnant_or_breastfeeding": 1
+  },
+  "min_level_rules": [
+    {
+      "any_of": ["previous_low_vitd", "malabsorption"],
+      "min_level": "MODERATE"
+    }
+  ]
+}

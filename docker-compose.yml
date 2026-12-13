@@ -1,0 +1,10 @@
+services:
+  bot:
+    build: .
+    container_name: vitd-check-bot
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      # Edit config/scoring_weights.json on the host, then `docker compose restart`
+      - ./config:/app/config:ro
